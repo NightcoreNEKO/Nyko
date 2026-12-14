@@ -1,6 +1,6 @@
 # Nyko
 
-一个无需构建、无需依赖的 Chrome / Edge Manifest V3 新标签页扩展。
+我纯属闲没事干的制作的 Chrome / Edge Manifest V3 新标签页扩展。
 
 ## 安装
 
